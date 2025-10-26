@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/839938449.svg)](https://doi.org/10.5281/zenodo.17449888)
+
 This repository contains the following data:
 - [data_analysis_scripts](https://github.com/noahlorinczcomi/gent_analysis/tree/main/data_analysis_scripts)
   - R scripts used to analyze data in [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5080346)
